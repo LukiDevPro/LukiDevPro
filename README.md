@@ -89,6 +89,24 @@ PHP / MySQL apps and static sites, deployed to shared hosting without a build st
 <tr>
 <td width="50%" valign="top">
 
+### [rush-wars-nulls](https://github.com/LukiDevPro/rush-wars-nulls)
+
+No description yet.
+
+`Python`
+
+</td>
+<td width="50%" valign="top">
+
+### [rush-wars-privat-server](https://github.com/LukiDevPro/rush-wars-privat-server)
+
+No description yet.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [neon-void](https://github.com/LukiDevPro/neon-void)
 
 Fast neon arcade space shooter that runs in your browser — one HTML file, no build step
