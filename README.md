@@ -89,9 +89,11 @@ PHP / MySQL apps and static sites, deployed to shared hosting without a build st
 <tr>
 <td width="50%" valign="top">
 
-### [Gane](https://github.com/LukiDevPro/Gane)
+### [Gane.github.io](https://github.com/LukiDevPro/Gane.github.io)
 
 No description yet.
+
+`HTML`
 
 </td>
 <td width="50%" valign="top">
