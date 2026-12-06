@@ -89,6 +89,13 @@ PHP / MySQL apps and static sites, deployed to shared hosting without a build st
 <tr>
 <td width="50%" valign="top">
 
+### [Gane](https://github.com/LukiDevPro/Gane)
+
+No description yet.
+
+</td>
+<td width="50%" valign="top">
+
 ### [rush-wars-nulls](https://github.com/LukiDevPro/rush-wars-nulls)
 
 No description yet.
@@ -96,6 +103,8 @@ No description yet.
 `Python`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [rush-wars-privat-server](https://github.com/LukiDevPro/rush-wars-privat-server)
@@ -103,8 +112,6 @@ No description yet.
 No description yet.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [neon-void](https://github.com/LukiDevPro/neon-void)
@@ -114,6 +121,8 @@ Fast neon arcade space shooter that runs in your browser — one HTML file, no b
 `HTML`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [magicbrawl.gg](https://github.com/LukiDevPro/magicbrawl.gg)
@@ -124,8 +133,6 @@ switch, download flow and an install walkthrough. Hand-written CSS, no framework
 `HTML` · `CSS` · `JS`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [Null's Magic Color](https://github.com/LukiDevPro/Nulls-Magic-Color)
